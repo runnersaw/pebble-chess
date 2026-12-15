@@ -121,35 +121,31 @@ static void create_bitmaps() {
 }
 
 static void destroy_bitmaps() {
-  #if defined(PBL_COLOR)
-    gbitmap_destroy(s_black_king);
-    gbitmap_destroy(s_black_knight);
-    gbitmap_destroy(s_black_rook);
-    gbitmap_destroy(s_black_bishop);
-    gbitmap_destroy(s_black_queen);
-    gbitmap_destroy(s_black_pawn);
-    gbitmap_destroy(s_white_king);
-    gbitmap_destroy(s_white_knight);
-    gbitmap_destroy(s_white_rook);
-    gbitmap_destroy(s_white_bishop);
-    gbitmap_destroy(s_white_queen);
-    gbitmap_destroy(s_white_pawn);
-    gbitmap_destroy(s_down_arrow);
-  #else
-    gbitmap_destroy(s_black_king_black);
-    gbitmap_destroy(s_black_knight_black);
-    gbitmap_destroy(s_black_rook_black);
-    gbitmap_destroy(s_black_bishop_black);
-    gbitmap_destroy(s_black_queen_black);
-    gbitmap_destroy(s_black_pawn_black);
-    gbitmap_destroy(s_black_king_white);
-    gbitmap_destroy(s_black_knight_white);
-    gbitmap_destroy(s_black_rook_white);
-    gbitmap_destroy(s_black_bishop_white);
-    gbitmap_destroy(s_black_queen_white);
-    gbitmap_destroy(s_black_pawn_white);
-    gbitmap_destroy(s_down_arrow);
-  #endif
+  gbitmap_destroy(s_black_king_black);
+  gbitmap_destroy(s_black_knight_black);
+  gbitmap_destroy(s_black_rook_black);
+  gbitmap_destroy(s_black_bishop_black);
+  gbitmap_destroy(s_black_queen_black);
+  gbitmap_destroy(s_black_pawn_black);
+  gbitmap_destroy(s_black_king_white);
+  gbitmap_destroy(s_black_knight_white);
+  gbitmap_destroy(s_black_rook_white);
+  gbitmap_destroy(s_black_bishop_white);
+  gbitmap_destroy(s_black_queen_white);
+  gbitmap_destroy(s_black_pawn_white);
+  gbitmap_destroy(s_white_king_black);
+  gbitmap_destroy(s_white_knight_black);
+  gbitmap_destroy(s_white_rook_black);
+  gbitmap_destroy(s_white_bishop_black);
+  gbitmap_destroy(s_white_queen_black);
+  gbitmap_destroy(s_white_pawn_black);
+  gbitmap_destroy(s_white_king_white);
+  gbitmap_destroy(s_white_knight_white);
+  gbitmap_destroy(s_white_rook_white);
+  gbitmap_destroy(s_white_bishop_white);
+  gbitmap_destroy(s_white_queen_white);
+  gbitmap_destroy(s_white_pawn_white);
+  gbitmap_destroy(s_down_arrow);
 }
 
 static void print_state(short state[8][8]) {
